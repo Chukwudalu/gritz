@@ -7,7 +7,7 @@ A lightweight, grid-based simulation tool built with PySide6. This project demon
 - **UI Style**: Dark themed interface with glow effects.
 
 ## Installation
-1. Clone the repo: `git clone https://github.com/Chukwudalu/repo_name.git`
+1. Clone the repo: `git clone https://github.com/Chukwudalu/gritz.git`
 2. Create a venv: `python -m venv venv`
 3. Activate & Install: `pip install -r requirements.txt`
 4. Run: `python app.py`
